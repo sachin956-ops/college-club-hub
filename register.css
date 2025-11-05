@@ -1,0 +1,116 @@
+/* --- Register Page: Encouraging Vibrant Theme --- */
+body {
+    font-family: 'Poppins', sans-serif; /* Friendly, modern font */
+    background-color: #e0f7fa; /* Light, airy background */
+    color: #263238;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 900px;
+    margin: 4rem auto;
+    padding: 0 1.5rem;
+}
+
+/* --- Header --- */
+header {
+    background-color: #00bcd4; /* Cyan/Turquoise header */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.nav-logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.nav-links a {
+    color: #ffffff;
+    font-weight: 500;
+}
+
+.nav-links a:hover {
+    color: #ffeb3b; /* Yellow hover */
+    text-decoration: none;
+}
+
+/* --- Registration Container --- */
+.registration-form-container {
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+    padding: 3rem 4rem;
+    border-top: 5px solid #ff9800; /* Orange encouragement line */
+}
+
+.form-header {
+    font-size: 2.5rem;
+    color: #ff9800; /* Orange title */
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.encouragement {
+    text-align: center;
+    color: #795548;
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+    border-bottom: 1px dashed #cfd8dc;
+    padding-bottom: 1.5rem;
+}
+
+/* --- Form Layout --- */
+.form-row {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 1.5rem;
+}
+
+.form-group {
+    flex: 1;
+}
+
+.form-group label {
+    font-weight: 600;
+    color: #00bcd4; /* Cyan label */
+    margin-bottom: 0.4rem;
+    display: block;
+}
+
+.form-group input, .form-group select {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1rem;
+    border: 2px solid #b2ebf2; /* Light cyan border */
+    border-radius: 8px;
+    box-sizing: border-box;
+    background-color: #f5feff;
+}
+
+.form-group input:focus, .form-group select:focus {
+    outline: none;
+    border-color: #ff9800; /* Orange focus */
+    box-shadow: 0 0 0 4px rgba(255, 152, 0, 0.2);
+}
+
+/* --- Submit Button --- */
+.submit-group {
+    margin-top: 3rem;
+}
+
+.btn-register {
+    width: 100%;
+    background-color: #4caf50; /* Encouraging Green */
+    color: #ffffff;
+    font-weight: 700;
+    padding: 1.2rem;
+    font-size: 1.2rem;
+    border-radius: 10px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn-register:hover {
+    background-color: #388e3c;
+    transform: translateY(-2px);
+}

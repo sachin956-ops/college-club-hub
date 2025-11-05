@@ -1,0 +1,109 @@
+/* --- Login Page: Welcoming Light Theme --- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f8ff; /* Very light blue/off-white */
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 4rem auto;
+    padding: 0 1.5rem;
+}
+
+/* --- Header & Navigation --- */
+header {
+    background-color: #ffffff;
+    border-bottom: 4px solid #a8c0ff; /* Light blue accent */
+}
+
+.nav-logo {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #1e3a8a; /* Dark blue logo */
+}
+
+.nav-links a {
+    color: #4a5568;
+}
+
+.nav-links a.active, .nav-links a:hover {
+    color: #1e3a8a;
+    background-color: #e0f2fe;
+    border-radius: 4px;
+}
+
+/* --- Login Panels --- */
+.login-wrapper {
+    display: flex;
+    gap: 3rem;
+}
+
+.login-panel {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    padding: 3rem;
+    border: 1px solid #e2e8f0;
+}
+
+.login-panel h2 {
+    font-size: 2rem;
+    color: #1e3a8a;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    text-align: center;
+    color: #718096;
+    margin-bottom: 2rem;
+}
+
+.form-group label {
+    color: #4a5568;
+    font-weight: 600;
+}
+
+.form-group input {
+    border: 1px solid #cbd5e0;
+    background-color: #f7fafc;
+    color: #333;
+    padding: 0.9rem;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus {
+    border-color: #1e3a8a;
+    box-shadow: 0 0 0 3px rgba(30, 58, 138, 0.1);
+}
+
+/* --- Buttons --- */
+.btn {
+    font-weight: 700;
+    padding: 1rem;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn-admin {
+    background-color: #f59e0b; /* Amber */
+}
+
+.btn-admin:hover {
+    background-color: #d97706;
+}
+
+.btn-student {
+    background-color: #10b981; /* Emerald */
+}
+
+.btn-student:hover {
+    background-color: #059669;
+}
+
+.register-link a {
+    color: #10b981;
+    font-weight: 600;
+}
